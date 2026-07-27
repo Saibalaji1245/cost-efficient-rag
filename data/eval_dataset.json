@@ -1,0 +1,17 @@
+[
+    {
+        "question": "What is the primary goal of the cost-efficient RAG application?",
+        "ground_truth_answer": "The primary goal is to design, implement, and evaluate a RAG application that minimizes costs by avoiding high-cost managed vector databases and using embedded or self-hosted alternatives.",
+        "relevant_chunk_ids": ["goal_1", "goal_2"]
+    },
+    {
+        "question": "Which vector stores are recommended for cost minimization?",
+        "ground_truth_answer": "Recommended vector stores include ChromaDB, LanceDB, Qdrant Embedded, pgvector, sqlite-vec, and FAISS.",
+        "relevant_chunk_ids": ["vector_stores_1"]
+    },
+    {
+        "question": "What retrieval metrics should be evaluated?",
+        "ground_truth_answer": "The retrieval metrics to evaluate are Recall@k, Hit Rate, Mean Reciprocal Rank (MRR), nDCG@k, and Context Precision.",
+        "relevant_chunk_ids": ["metrics_1"]
+    }
+]
